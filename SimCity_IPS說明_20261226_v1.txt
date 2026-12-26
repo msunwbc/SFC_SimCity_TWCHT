@@ -1,0 +1,19 @@
+﻿SimCity 中文版 IPS 說明
+日期：2026-12-26　版本：v1
+
+修補檔：SimCity_CHT_20261225_v0.4.ips（對應中文版 ROM v0.4，2026-12-25）
+作者：MSUN
+
+原版 ROM（要用這一顆）
+  SimCity (Japan)，無檔頭，524,288 bytes
+  MD5   fbb0966e5f977af9e3f475c3da667526
+  CRC32 A39FD8D8
+
+套用後
+  1,048,576 bytes（ROM 會從 512 KB 變成 1 MB，正常）
+  MD5   3519645395256d8645d36b57aeead8af
+  CRC32 6AA956B8
+
+注意
+  原版若是 524,800 bytes，表示多了 512 bytes 檔頭，要先去掉檔頭再套用。
+  換新版 ROM 後不要讀模擬器的即時存檔；遊戲內的存檔可以沿用。
