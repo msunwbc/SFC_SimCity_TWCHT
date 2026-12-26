@@ -1,7 +1,7 @@
 ﻿SimCity 中文版 IPS 說明
 日期：2026-12-26　版本：v1
 
-修補檔：SimCity_CHT_20261225_v0.4.ips（對應中文版 ROM v0.4，2026-12-25）
+修補檔：SimCity_CHT_20261225.ips
 作者：MSUN
 
 原版 ROM（要用這一顆）
